@@ -1,0 +1,14 @@
+address	evidence	established_scope	open_obligation
+0x65252c-0x652557	Spawn string and factory/constructor addresses	registration entry	Resolve serialized class key and skate-path reachability
+0x640cab-0x640d0f	vtable assignments and scheduler constructor	object embeds scheduler at +0x84	Prove reachable instance count
+0x5f744b;0x5f745d;0x5f74dd	Branch separates both direct primary-scheduler call sites	At most one direct 0x5f4b00 call per ordinary invocation of 0x5f7440	Indirect callbacks and recursive reentry remain open
+0x5f749c	Direct pending activation with zero float argument	Possible additional activation after primary scheduler	Bound transitive controller calls
+0x5f8a27-0x5f8a3f	Conditional virtual call through +0x0c on activation	Spawn activation can invoke update when flag +0x28 is set	Reachability and reentry closure
+0x5fa94b-0x5fa95d	Optional recursion through unsigned 16-bit relative offset	Serialized inheritance traversal	Prove termination and depth on actual file
+0x5fa96d-0x5fa998	Descriptor size 1<<((d>>1)&3); offset d>>3; continuation d&1	Per-record descriptor semantics	Decode root and action references from actual file
+0x5fa9b4-0x5fa9fa	Mask 0xfff8 selects recursive type-resolution path	Type resolution has no local test for nonzero relative offset	Establish valid input graph and termination
+0x5faa17-0x5faa6b	Unsigned byte count and four-byte relative pointers	At most 255 iterations in one array decode	Bound number of relevant arrays
+0x5faa77-0x5faac1	Unsigned byte count; one initial call and two call instructions per loop	At most 511 immediate call instructions executed in this routine per normally terminating invocation	Transitive calls and runtime applicability remain unbounded by this result
+0x61a650-0x61a68c	Linear lookup; matching key calls registered callback at entry+8	Registry lookup mechanics	Resolve registered keys from action data
+0x61a693;0x61a700-0x61a734	Reserve 800 entries; capacity growth when count equals capacity	800 is a reservation and cannot be used as a hard capacity bound	Establish actual registry entries
+0x5f6264-0x5f62a4	Index guard, type lookup and conditional descriptor decode	Indexed construction path	Identify controller-bearing class instances

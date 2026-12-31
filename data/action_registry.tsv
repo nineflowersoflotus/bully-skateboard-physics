@@ -1,0 +1,7 @@
+name_va	name
+0x0093b028	Spawn
+0x0093b03c	AddMoney
+0x0093b030	HoldState
+0x0093b010	SpecialIncrementCharge
+0x00931d10	SpecialIncreaseTrack
+0x0093aff8	SprintIncrementCharge

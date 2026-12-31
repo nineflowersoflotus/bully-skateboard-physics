@@ -1,0 +1,16 @@
+offset_decimal	offset_hex	string
+13650	0x3552	../ExitSkateboardJump
+13951	0x367f	../ExitSkateboardCombat
+14735	0x398f	../ExitSkateboard
+14960	0x3a70	SkateOllieLand
+15076	0x3ae4	SkateFall
+15277	0x3bad	../../../KickBallSpawn
+15614	0x3cfe	SkateLand
+15646	0x3d1e	../../../../../../../../HitTree/Standing/WallHits/SkateboardWallHit
+15714	0x3d62	../../../../../../../HitTree/Standing/WallHits/SkateboardWallHit
+15836	0x3ddc	SkateOllieUp
+16018	0x3e92	../../KickBallSpawn
+16038	0x3ea6	../../../../../HitTree/Standing/WallHits/SkateboardWallHit
+16097	0x3ee1	SkatePush
+16107	0x3eeb	../../../../../../HitTree/Standing/WallHits/SkateboardWallHit
+16213	0x3f55	Skateboard
