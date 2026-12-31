@@ -1,0 +1,65 @@
+group	target_va	containing_export_function	status
+controller	0x006135E0	0x00613520	nearest preceding entry; containment unverified
+controller	0x006148F3	0x00613520	nearest preceding entry; containment unverified
+controller	0x00614A3F	0x00613520	nearest preceding entry; containment unverified
+controller	0x00614BDE	0x00613520	nearest preceding entry; containment unverified
+controller	0x00613EFF	0x00613520	nearest preceding entry; containment unverified
+controller	0x00613F1F	0x00613520	nearest preceding entry; containment unverified
+controller	0x0060C9D2	0x0060C400	nearest preceding entry; containment unverified
+scheduler	0x005F4B00	0x005F4B00	exact entry
+scheduler	0x005F4110	0x005F4110	exact entry
+scheduler	0x005F4270	0x005F4270	exact entry
+scheduler	0x005F4390	0x005F4390	exact entry
+scheduler	0x005F44E0	0x005F44E0	exact entry
+scheduler	0x005F3DE0	0x005F3DE0	exact entry
+scheduler	0x005F3F30	0x005F3F30	exact entry
+scheduler	0x005F46E0	0x005F46E0	exact entry
+scheduler	0x005F4790	0x005F4790	exact entry
+scheduler	0x005F4A50	0x005F4A50	exact entry
+scheduler	0x005F45F0	0x005F45F0	exact entry
+scheduler	0x005F4AC0	0x005F4AC0	exact entry
+scheduler	0x005F55F0	0x005F55F0	exact entry
+scheduler	0x005F89C0	0x005F88D0	nearest preceding entry; containment unverified
+scheduler	0x005F7440	0x005F7440	exact entry
+scheduler	0x006AB604	0x006AB580	nearest preceding entry; containment unverified
+scheduler	0x006AB623	0x006AB580	nearest preceding entry; containment unverified
+scheduler	0x006AB6E0	0x006AB670	nearest preceding entry; containment unverified
+scheduler	0x0067CCFF	0x0067CBF0	nearest preceding entry; containment unverified
+scheduler	0x0067CCE0	0x0067CBF0	nearest preceding entry; containment unverified
+scheduler	0x006865B2	0x00685C50	nearest preceding entry; containment unverified
+scheduler	0x004740F0	0x004740F0	exact entry
+callbacks	0x00609650	0x00609650	exact entry
+callbacks	0x00609C90	0x00609C50	nearest preceding entry; containment unverified
+callbacks	0x00664FE0	0x00664FE0	exact entry
+callbacks	0x00664C60	0x00664C60	exact entry
+callbacks	0x006650E6	0x00664FE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CAE0	0x0060CAE0	exact entry
+contact_solver	0x0060CB8E	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CC28	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CF22	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CF80	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CFDB	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060CFE1	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D00D	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D014	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D022	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D037	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D078	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D3FE	0x0060CAE0	nearest preceding entry; containment unverified
+contact_solver	0x0060D76E	0x0060CAE0	nearest preceding entry; containment unverified
+integration	0x0043019A	0x0042FEB0	nearest preceding entry; containment unverified
+integration	0x0045FAB0	0x0045FAB0	exact entry
+integration	0x005EF0A0	0x005EF0A0	exact entry
+integration	0x005EF100	0x005EF100	exact entry
+integration	0x0047DB40	0x0047DB40	exact entry
+integration	0x0047E473	0x0047DB40	nearest preceding entry; containment unverified
+integration	0x0047D660	0x0047D660	exact entry
+integration	0x004698B0	0x004698B0	exact entry
+integration	0x004698E2	0x004698B0	nearest preceding entry; containment unverified
+integration	0x00473350	0x00473330	nearest preceding entry; containment unverified
+integration	0x0046ABE0	0x0046ABE0	exact entry
+integration	0x00413A80	0x00413A80	exact entry
+integration	0x0046DCA0	0x0046DCA0	exact entry
+integration	0x00414C6D	0x00414C20	nearest preceding entry; containment unverified
+runtime_mass	0x0048097B	0x00480130	nearest preceding entry; containment unverified
+runtime_mass	0x004809C4	0x00480130	nearest preceding entry; containment unverified
