@@ -6,7 +6,7 @@ namespace Bully.Physics.Steering
 /-- Real-valued model of the active analog branch, with stable axis reads.
     x is the effective lateral input, y is channel 17, f is the dot product. -/
 noncomputable def adjusted (kb kf x y f : ℝ) : ℝ :=
-  x + (if 0 < x then 1 else -1) *
+  x + (if 0 ≤ x then 1 else -1) *
     |y * (1 - |f|) * (if y < 0 then kb else kf)|
 
 noncomputable def signedPower (p z : ℝ) : ℝ :=
@@ -22,12 +22,14 @@ theorem sign_preserved (kb kf p x y f : ℝ) (hx : x ≠ 0) :
     unfold adjusted
     split
     · rename_i hpos
+      have hp := lt_of_le_of_ne hpos (Ne.symm hx)
       rw [one_mul]
-      exact iff_of_true (add_pos_of_pos_of_nonneg hpos (abs_nonneg _)) hpos
+      exact iff_of_true (add_pos_of_pos_of_nonneg hp (abs_nonneg _)) hp
     · rename_i hneg
+      have hn := lt_of_not_ge hneg
       rw [neg_one_mul]
-      exact iff_of_false (not_lt.mpr (add_nonpos (le_of_not_gt hneg)
-        (neg_nonpos.mpr (abs_nonneg _)))) hneg
+      exact iff_of_false (not_lt.mpr (add_nonpos (hn.le)
+        (neg_nonpos.mpr (abs_nonneg _)))) hn.not_gt
   simp only [h, abs_mul, abs_of_nonneg (Real.rpow_nonneg (abs_nonneg _) _)]
   rcases lt_or_gt_of_ne hx with hneg | hpos
   · simp [hneg.not_gt]
@@ -43,11 +45,15 @@ theorem magnitude (kb kf p x y f : ℝ) :
   unfold adjusted
   split
   · rename_i hx
-    rw [one_mul, abs_of_pos hx, abs_of_pos (add_pos_of_pos_of_nonneg hx (abs_nonneg _))]
+    rw [one_mul, abs_of_nonneg hx, abs_of_nonneg (add_nonneg hx (abs_nonneg _))]
   · rename_i hx
-    rw [neg_one_mul, abs_of_nonpos (le_of_not_gt hx), abs_of_nonpos
-      (add_nonpos (le_of_not_gt hx) (neg_nonpos.mpr (abs_nonneg _)))]
+    rw [neg_one_mul, abs_of_nonpos ((lt_of_not_ge hx).le), abs_of_nonpos
+      (add_nonpos ((lt_of_not_ge hx).le) (neg_nonpos.mpr (abs_nonneg _)))]
     ring_nf
+
+theorem adjusted_zero (kb kf y f : ℝ) :
+    adjusted kb kf 0 y f = |y * (1 - |f|) * (if y < 0 then kb else kf)| := by
+  simp [adjusted]
 
 theorem backward_steering_amplification {kb kf p x y f : ℝ}
     (hk : kf < kb) (hkf : 0 ≤ kf) (hp : 0 < p)
@@ -104,6 +110,7 @@ theorem saturation_example :
   have hb := h.trans (bully_raw (x := 4 / 5) (y := 1 / 2) (f := 0) (by norm_num) (by norm_num))
   rw [clip_magnitude, clip_magnitude, min_eq_left h.le, min_eq_left hb.le]
 
+#print axioms adjusted_zero
 #print axioms sign_preserved
 #print axioms bully_raw
 #print axioms clipped_iff
