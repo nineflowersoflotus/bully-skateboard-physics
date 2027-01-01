@@ -1,0 +1,72 @@
+parameter	source	little_endian	exact_value_or_interval	writer_va	reader_va	scope
+Pump C+28 contact enable	Vehicles.cat record 12931 byte 12980	01	1	5FA940 -> 60C7F3	614433	resolved record copied intact
+Pump C+4C solver selector	Vehicles.cat record 12931 byte 13034	01	1	5FA940 -> 60C7F3	613779	resolved record copied intact
+Pump C+2C steering base	Vehicles.cat record 12931 byte 12983	3333533f	13841203/16777216	5FA940 -> 60C7F3	613A63	resolved record copied intact
+Pump C+50 drive	Vehicles.cat record 12617 byte 12621	0ad7a33b	5368709/1073741824	5FA940 -> 60C7F3	60CD3C	resolved record copied intact
+Pump C+54 brake	Vehicles.cat record 12617 byte 12627	17b75138	13743895/274877906944	5FA940 -> 60C7F3	60CD4D	resolved record copied intact
+Pump C+58 adhesion	Vehicles.cat record 12683 byte 12699	6666663f	7549747/8388608	5FA940 -> 60C7F3	60CC21	resolved record copied intact
+Pump C+5C primary	Vehicles.cat record 12683 byte 12705	6666663f	7549747/8388608	5FA940 -> 60C7F3	60CFC2,60D00D	resolved record copied intact
+Pump C+60 lateral	Vehicles.cat record 12931 byte 13064	6666663f	7549747/8388608	5FA940 -> 60C7F3	60CF50	resolved record copied intact
+Pump C+64 M	Vehicles.cat record 12931 byte 13070	0000b442	90	5FA940 -> 60C7F3	60CF7E	resolved record copied intact
+Pump C+68 I	Vehicles.cat record 12931 byte 13076	00004843	200	5FA940 -> 60C7F3	60CF85	resolved record copied intact
+Pump C+6C angular base	Vehicles.cat record 12683 byte 12711	3333733f	15938355/16777216	5FA940 -> 60C7F3	614ECC	resolved record copied intact
+Pump C+70 angle scale	Vehicles.cat record 12617 byte 12633	0000003f	1/2	5FA940 -> 60C7F3	613B13	resolved record copied intact
+Pump C+74 signed gate	Vehicles.cat record 12617 byte 12639	7b142e3e	11408507/67108864	5FA940 -> 60C7F3	60CE27	resolved record copied intact
+Pump C+78 floor	Vehicles.cat record 12931 byte 13100	00000000	0	5FA940 -> 60C7F3	60CCED	resolved record copied intact
+Coast C+28 contact enable	Vehicles.cat record 12931 byte 12980	01	1	5FA940 -> 60C7F3	614433	resolved record copied intact
+Coast C+4C solver selector	Vehicles.cat record 8683 byte 8687	01	1	5FA940 -> 60C7F3	613779	resolved record copied intact
+Coast C+2C steering base	Vehicles.cat record 11989 byte 11996	3333533f	13841203/16777216	5FA940 -> 60C7F3	613A63	resolved record copied intact
+Coast C+50 drive	Vehicles.cat record 12931 byte 13040	6f12833b	8589935/2147483648	5FA940 -> 60C7F3	60CD3C	resolved record copied intact
+Coast C+54 brake	Vehicles.cat record 8683 byte 8693	6f12033a	8589935/17179869184	5FA940 -> 60C7F3	60CD4D	resolved record copied intact
+Coast C+58 adhesion	Vehicles.cat record 12931 byte 13052	3333333f	11744051/16777216	5FA940 -> 60C7F3	60CC21	resolved record copied intact
+Coast C+5C primary	Vehicles.cat record 12375 byte 12409	3333733f	15938355/16777216	5FA940 -> 60C7F3	60CFC2,60D00D	resolved record copied intact
+Coast C+60 lateral	Vehicles.cat record 12375 byte 12415	9a99593f	7130317/8388608	5FA940 -> 60C7F3	60CF50	resolved record copied intact
+Coast C+64 M	Vehicles.cat record 12931 byte 13070	0000b442	90	5FA940 -> 60C7F3	60CF7E	resolved record copied intact
+Coast C+68 I	Vehicles.cat record 12931 byte 13076	00004843	200	5FA940 -> 60C7F3	60CF85	resolved record copied intact
+Coast C+6C angular base	Vehicles.cat record 12375 byte 12421	8fc2753f	16106127/16777216	5FA940 -> 60C7F3	614ECC	resolved record copied intact
+Coast C+70 angle scale	Vehicles.cat record 12931 byte 13088	9a99193f	5033165/8388608	5FA940 -> 60C7F3	613B13	resolved record copied intact
+Coast C+74 signed gate	Vehicles.cat record 12375 byte 12427	b81e053e	1090519/8388608	5FA940 -> 60C7F3	60CE27	resolved record copied intact
+Coast C+78 floor	Vehicles.cat record 12931 byte 13100	00000000	0	5FA940 -> 60C7F3	60CCED	resolved record copied intact
+P+158 mass	0x0090D0C8	00008c42	70	4809C4	46A7E9	constructor only
+P+15C rotational divisor	0x00900490	0000c842	100	4809DC	46A9DE	constructor only
+P+160 drag	0x0090D0C4	e73ebb3b	12271335/2147483648	4809E9	469A14,469ABD	constructor only
+startup reference	0x00B0B198	00004842	50	image	8E2450	image bytes
+normal subtraction	0x00900E48	000000c0ccccdc3f	7549747/16777216	image	61488C	image bytes
+front lever	0x00918470	0000000000001240	9/2	image	61447D	image bytes
+lever Z	0x00900DFC	000000bf	-1/2	image	614858	image bytes
+correction k	0x00931680	00000020ae47f13f	9059697/8388608	image	60D16C	image bytes
+state threshold	0x0090054C	0ad7233c	5368709/536870912	image	60D094	image bytes
+sample threshold	0x008FF230	acc52737	2748779/274877906944	image	60CB6D	image bytes
+fallback limit	0x00931688	17b7d137	13743895/549755813888	image	60CE92..60CF20	image bytes
+lateral brake reduction	0x00900D50	000000403333e33f	5033165/8388608	image	60CF6C	image bytes
+drive and yaw threshold scale	0x00900128	000000a09999b93f	13421773/134217728	image	60CD55..60CD90,614D40	image bytes
+yaw negative threshold	0x009316E0	7cd920be	-2635359/16777216	image	614D1A,614DBB	image bytes
+yaw positive threshold	0x009316DC	7cd9203e	2635359/16777216	image	614E26	image bytes
+linked speed scale	0x00B0B144	00000040	2	image	614CBE	image bytes
+linked speed bias	0x00B0B148	cdcccc3e	13421773/33554432	image	614CC4	image bytes
+yaw clear squared speed	0x0091CB58	000000e0e2360a3f	13743895/274877906944	image	614C17	image bytes
+material drag A	0x00900D40	000000606666ee3f	15938355/16777216	image	614FA4	image bytes
+material drag B and angular factor	0x008FFCF8	0000008014aeef3f	4152361/4194304	image	614F54,469B40	image bytes
+timer divisor	0x00A14A54	0ad7a33c	5368709/268435456	image	45BACD	image bytes
+timer threshold	0x009055A0	0000003f	1/2	image	45BAF4	image bytes
+timer cap	0x00900C14	00004040	3	image	45BBD9	image bytes
+timer substep	0x00900484	cdcc4c3e	13421773/67108864	image	47DC49	image bytes
+sleep threshold	0x0090C700	000000c07493683f	6442451/2147483648	image	469C8C	image bytes
+mode2 tarmac	0x0090AD28	14ae473f	3271557/4194304	image	45B570	image bytes
+weather coefficient	0x00900C18	000000a09999a93f	13421773/268435456	image	45B5B1	image bytes
+drag half	0x008FF1F8	000000000000e03f	1/2	image	469AC3	image bytes
+setupScale	50 and 10	6e12833b	4294967/1073741824	8E245C,8E247C	60CB8E	unchanged reference
+D	surface.dat Road/Rubber	00009040	9/2	45B4B0,45B4BA	45B521	hit bytes 26,1
+inverse mass	P+158	a10e6a3c	15339169/1073741824	46A7F3	46A7F7	mass 70, nearest binary32
+inverse inertia	P+15C	0ad7233c	5368709/536870912	46AA10	46AA16	divisor 100, nearest binary32
+h	derived	-	[1/2,3]	-	see proofs	normal positive timer, flags clear, cap on, no subsequent overwrite
+R	derived	-	[0,243/5000]	-	see proofs	h in [0,3], tracks, D<=4.5, E in [0,1]
+R table	derived	-	[0,648/10000]	-	see proofs	same with D<=6
+mass ratio	derived	-	9/7	-	see proofs	real arithmetic, M=90 and P+158=70
+effective mass	derived	-	(0,90]	-	see proofs	M=90, I=200, finite real inputs
+squared frame budget	derived	-	[0,2]	-	see proofs	right length <=1, ideal rotation and normalization
+q squared	derived	-	[0,2]	-	see proofs	frame budget, length of F <=1
+arm 1	derived	-	[0,5]	-	see proofs	zero COM, bounded body axes
+arm 2	derived	-	[0,8]	-	see proofs	zero COM, bounded body axes
+controller K	derived	-	0 or 2	-	see proofs	active contact block, completed calls
+M_ctrl	derived	-	open	-	see proofs	scheduler and action dispatch

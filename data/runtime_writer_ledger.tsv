@@ -1,0 +1,473 @@
+field_or_path	va	bytes	instruction	evidence	receiver_or_gate	status
+P mass, rotation, drag	0x4809C4	d99e58010000	fstp dword ptr [esi + 0x158]	physical_parameter_writers.asm	P constructor via 49b30d	initial only
+P mass, rotation, drag	0x4809DC	d99e5c010000	fstp dword ptr [esi + 0x15c]	physical_parameter_writers.asm	P constructor via 49b30d	initial only
+P mass, rotation, drag	0x4809E9	d99e60010000	fstp dword ptr [esi + 0x160]	physical_parameter_writers.asm	P constructor via 49b30d	initial only
+P COM	0x468EF6	d9966c010000	fst dword ptr [esi + 0x16c]	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x468EFC	d99670010000	fst dword ptr [esi + 0x170]	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x468F02	d99674010000	fst dword ptr [esi + 0x174]	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x469054	89866c010000	mov dword ptr [esi + 0x16c], eax	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x469082	898e70010000	mov dword ptr [esi + 0x170], ecx	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x469095	899674010000	mov dword ptr [esi + 0x174], edx	physical_parameter_writers.asm	base constructor	zero at initialization
+P COM	0x46A855	ffd2	call edx	effective_mass.asm	P virtual +14	skipped when 8283d0 returns false
+P COM	0x46A859	0f84dd000000	je 0x46a93c	effective_mass.asm	P virtual +14	skipped when 8283d0 returns false
+P COM	0x46A916	d99e6c010000	fstp dword ptr [esi + 0x16c]	effective_mass.asm	P virtual +14	skipped when 8283d0 returns false
+P COM	0x46A926	d99e70010000	fstp dword ptr [esi + 0x170]	effective_mass.asm	P virtual +14	skipped when 8283d0 returns false
+P COM	0x46A936	d99e74010000	fstp dword ptr [esi + 0x174]	effective_mass.asm	P virtual +14	skipped when 8283d0 returns false
+embedded +3bc	0x48018A	8d8ebc030000	lea ecx, [esi + 0x3bc]	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x4801AC	e84fc10000	call 0x48c300	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C3F3	d99058010000	fst dword ptr [eax + 0x158]	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C3FF	d9905c010000	fst dword ptr [eax + 0x15c]	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x4750AD	8d8ebc030000	lea ecx, [esi + 0x3bc]	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x4750C1	e8ba740100	call 0x48c580	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C721	d99e60010000	fstp dword ptr [esi + 0x160]	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C7D8	898e6c010000	mov dword ptr [esi + 0x16c], ecx	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C7DE	899670010000	mov dword ptr [esi + 0x170], edx	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +3bc	0x48C7EB	898674010000	mov dword ptr [esi + 0x174], eax	physical_parameter_writers.asm	ECX=P+3bc on shown calls	different base
+embedded +b44	0x4801E1	8d8e440b0000	lea ecx, [esi + 0xb44]	physical_parameter_writers.asm	ECX=P+b44	different base
+embedded +b44	0x4801E8	e8634dffff	call 0x474f50	physical_parameter_writers.asm	ECX=P+b44	different base
+embedded +b44	0x474FA2	898870010000	mov dword ptr [eax + 0x170], ecx	physical_parameter_writers.asm	ECX=P+b44	different base
+embedded +b44	0x474FA8	898874010000	mov dword ptr [eax + 0x174], ecx	physical_parameter_writers.asm	ECX=P+b44	different base
+embedded +1314	0x48020B	8d8e14130000	lea ecx, [esi + 0x1314]	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x480211	e89a8a0000	call 0x488cb0	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x47510B	8d8e14130000	lea ecx, [esi + 0x1314]	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x47512F	e87c3b0100	call 0x488cb0	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E5A	898158010000	mov dword ptr [ecx + 0x158], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E60	89815c010000	mov dword ptr [ecx + 0x15c], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E66	898160010000	mov dword ptr [ecx + 0x160], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E78	89816c010000	mov dword ptr [ecx + 0x16c], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E7E	898170010000	mov dword ptr [ecx + 0x170], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E84	898174010000	mov dword ptr [ecx + 0x174], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+embedded +1314	0x488E8A	898178010000	mov dword ptr [ecx + 0x178], eax	physical_parameter_writers.asm	ECX=P+1314	+174 and +178 clear P+1488 and P+148c
+P receiver	0x480144	c706d4d09000	mov dword ptr [esi], 0x90d0d4	physical_parameter_writers.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x49B314	c706a41b9100	mov dword ptr [esi], 0x911ba4	physical_parameter_writers.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x613612	8b8780000000	mov eax, dword ptr [edi + 0x80]	angular_velocity_update.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x613618	8b7008	mov esi, dword ptr [eax + 8]	angular_velocity_update.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x60CB01	8b8780000000	mov eax, dword ptr [edi + 0x80]	contact_saturation.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x60CB0E	8b7008	mov esi, dword ptr [eax + 8]	contact_saturation.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x60D4AE	e82dd3e5ff	call 0x46a7e0	effective_mass.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x46A7E7	8bf1	mov esi, ecx	effective_mass.asm	P=[[C+80]+8]	vtable identity required at use
+P receiver	0x46A954	8bf1	mov esi, ecx	effective_mass.asm	P=[[C+80]+8]	vtable identity required at use
+C construction	0x6082FB	c6412801	mov byte ptr [ecx + 0x28], 1	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x60831D	88414c	mov byte ptr [ecx + 0x4c], al	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x608346	d95958	fstp dword ptr [ecx + 0x58]	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x60834F	d9595c	fstp dword ptr [ecx + 0x5c]	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x608354	d95160	fst dword ptr [ecx + 0x60]	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x608357	d95164	fst dword ptr [ecx + 0x64]	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x60835A	d95968	fstp dword ptr [ecx + 0x68]	physical_parameter_writers.asm	default constructor	record assignment required
+C construction	0x608363	d9596c	fstp dword ptr [ecx + 0x6c]	physical_parameter_writers.asm	default constructor	record assignment required
+C record	0x60C7C9	c706c40e9300	mov dword ptr [esi], 0x930ec4	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C record	0x60C7EC	b929000000	mov ecx, 0x29	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C record	0x60C7F3	f3a5	rep movsd dword ptr es:[edi], dword ptr [esi]	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C record	0x60C7FE	89424c	mov dword ptr [edx + 0x4c], eax	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C record	0x60C801	8b8580000000	mov eax, dword ptr [ebp + 0x80]	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C record	0x60C807	88581c	mov byte ptr [eax + 0x1c], bl	physical_parameter_writers.asm	29h dwords from EBP	complete 164 byte block
+C state	0x60C8A4	d99d8c000000	fstp dword ptr [ebp + 0x8c]	physical_parameter_writers.asm	C+8c..a0	dynamic steering state
+C state	0x60C92D	898d98000000	mov dword ptr [ebp + 0x98], ecx	physical_parameter_writers.asm	C+8c..a0	dynamic steering state
+C state	0x60C933	d99d90000000	fstp dword ptr [ebp + 0x90]	physical_parameter_writers.asm	C+8c..a0	dynamic steering state
+C state	0x60C939	89959c000000	mov dword ptr [ebp + 0x9c], edx	physical_parameter_writers.asm	C+8c..a0	dynamic steering state
+C state	0x60C93F	889da0000000	mov byte ptr [ebp + 0xa0], bl	physical_parameter_writers.asm	C+8c..a0	dynamic steering state
+C state	0x613AF5	d9978c000000	fst dword ptr [edi + 0x8c]	contact_normalization.asm	C+8c..a0	dynamic steering state
+C state	0x61403C	d99f90000000	fstp dword ptr [edi + 0x90]	angular_velocity_update.asm	C+8c..a0	dynamic steering state
+P controller flags	0x60C951	899934130000	mov dword ptr [ecx + 0x1334], ebx	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60C96A	898174140000	mov dword ptr [ecx + 0x1474], eax	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60C981	898284140000	mov dword ptr [edx + 0x1484], eax	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60C995	899a84140000	mov dword ptr [edx + 0x1484], ebx	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60C9FD	c7813413000001000000	mov dword ptr [ecx + 0x1334], 1	angular_velocity_update.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60CA10	c7807414000000000000	mov dword ptr [eax + 0x1474], 0	angular_velocity_update.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60CA23	c7828414000000000000	mov dword ptr [edx + 0x1484], 0	angular_velocity_update.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60D7A1	c7803413000000000000	mov dword ptr [eax + 0x1334], 0	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60D7B5	898874140000	mov dword ptr [eax + 0x1474], ecx	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60E24B	898234130000	mov dword ptr [edx + 0x1334], eax	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x60E257	c7827414000000000000	mov dword ptr [edx + 0x1474], 0	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x6165F2	899e74140000	mov dword ptr [esi + 0x1474], ebx	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x6165F8	899e84140000	mov dword ptr [esi + 0x1484], ebx	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P controller flags	0x6165FE	898634130000	mov dword ptr [esi + 0x1334], eax	physical_parameter_writers.asm	controller entry, exit and alternate actions	must identify active path
+P correction state	0x4750D3	d9965c1d0000	fst dword ptr [esi + 0x1d5c]	physical_parameter_writers.asm	P+1d5c	both correction branches covered
+P correction state	0x60C9DF	d9995c1d0000	fstp dword ptr [ecx + 0x1d5c]	physical_parameter_writers.asm	P+1d5c	both correction branches covered
+P correction state	0x6140AC	d99e5c1d0000	fstp dword ptr [esi + 0x1d5c]	angular_velocity_update.asm	P+1d5c	both correction branches covered
+P correction state	0x61410E	d9965c1d0000	fst dword ptr [esi + 0x1d5c]	angular_velocity_update.asm	P+1d5c	both correction branches covered
+P correction state	0x614164	d99e5c1d0000	fstp dword ptr [esi + 0x1d5c]	angular_velocity_update.asm	P+1d5c	both correction branches covered
+P correction state	0x61418B	d9965c1d0000	fst dword ptr [esi + 0x1d5c]	angular_velocity_update.asm	P+1d5c	both correction branches covered
+P link flags	0x5CC253	81fb88000000	cmp ebx, 0x88	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x5CC25E	89849f14130000	mov dword ptr [edi + ebx*4 + 0x1314], eax	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x5FD88E	89848a14130000	mov dword ptr [edx + ecx*4 + 0x1314], eax	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x60FA51	89948814130000	mov dword ptr [eax + ecx*4 + 0x1314], edx	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x67C604	838b8c14000009	or dword ptr [ebx + 0x148c], 9	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x67CF20	89968c140000	mov dword ptr [esi + 0x148c], edx	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P link flags	0x67CF2C	d996c8160000	fst dword ptr [esi + 0x16c8]	physical_parameter_writers.asm	indexed P+1314 or other receivers	index 94 and receiver exclusions open
+P linked object	0x4802F9	899ec8160000	mov dword ptr [esi + 0x16c8], ebx	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x479EF3	8d8ec8160000	lea ecx, [esi + 0x16c8]	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x479F11	e88a8dffff	call 0x472ca0	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x479F67	8d8ec8160000	lea ecx, [esi + 0x16c8]	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x479F6D	e89edf1500	call 0x5d7f10	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x4812FB	8d8ec8160000	lea ecx, [esi + 0x16c8]	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x481301	e80a6c1500	call 0x5d7f10	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x5D7F24	e8b7d8e8ff	call 0x4657e0	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x5D7F34	e897d8e8ff	call 0x4657d0	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P linked object	0x450927	c70200000000	mov dword ptr [edx], 0	physical_parameter_writers.asm	reference slot and cleanup	registration and indirect nulling, pointer assignment open
+P ground record	0x480335	899e58170000	mov dword ptr [esi + 0x1758], ebx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x480395	d9965c170000	fst dword ptr [esi + 0x175c]	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x48039B	d99660170000	fst dword ptr [esi + 0x1760]	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x4803A1	d99664170000	fst dword ptr [esi + 0x1764]	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x478BDF	89865c170000	mov dword ptr [esi + 0x175c], eax	contact_normalization.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x478BEB	898e60170000	mov dword ptr [esi + 0x1760], ecx	contact_normalization.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x478BF7	899664170000	mov dword ptr [esi + 0x1764], edx	contact_normalization.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482CB8	8886be010000	mov byte ptr [esi + 0x1be], al	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482CC5	898e4c170000	mov dword ptr [esi + 0x174c], ecx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482CCB	899650170000	mov dword ptr [esi + 0x1750], edx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482CD7	898654170000	mov dword ptr [esi + 0x1754], eax	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482CF3	893b	mov dword ptr [ebx], edi	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D31	88966c170000	mov byte ptr [esi + 0x176c], dl	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D4C	888e6e170000	mov byte ptr [esi + 0x176e], cl	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D66	89863c170000	mov dword ptr [esi + 0x173c], eax	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D6C	898e40170000	mov dword ptr [esi + 0x1740], ecx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D79	899644170000	mov dword ptr [esi + 0x1744], edx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D84	ffd2	call edx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482D9D	7a24	jp 0x482dc3	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482DB1	89865c170000	mov dword ptr [esi + 0x175c], eax	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482DB7	898e60170000	mov dword ptr [esi + 0x1760], ecx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+P ground record	0x482DBD	899664170000	mov dword ptr [esi + 0x1764], edx	physical_parameter_writers.asm	constructor, reset and collision path	fresh and retained normals distinct
+ground table	0x45B4B0	d91485f8a8c100	fst dword ptr [eax*4 + 0xc1a8f8]	physical_parameter_writers.asm	symmetric table and lookup	requires successful load and hit pair
+ground table	0x45B4BA	d91b	fstp dword ptr [ebx]	physical_parameter_writers.asm	symmetric table and lookup	requires successful load and hit pair
+ground table	0x45B521	d9048df8a8c100	fld dword ptr [ecx*4 + 0xc1a8f8]	physical_parameter_writers.asm	symmetric table and lookup	requires successful load and hit pair
+setup scale	0x8E245C	d91d4450b601	fstp dword ptr [0x1b65044]	physical_parameter_writers.asm	startup and read	constant reference required
+setup scale	0x8E247C	d91d4850b601	fstp dword ptr [0x1b65048]	physical_parameter_writers.asm	startup and read	constant reference required
+setup scale	0x60CB8E	d9054850b601	fld dword ptr [0x1b65048]	contact_saturation.asm	startup and read	constant reference required
+contact dispatch	0x613779	807f4c01	cmp byte ptr [edi + 0x4c], 1	angular_velocity_update.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614422	83be5817000000	cmp dword ptr [esi + 0x1758], 0	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614429	0f84b00b0000	je 0x614fdf	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614433	0f84ac070000	je 0x614be5	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614444	0f84e0030000	je 0x61482a	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x6146DC	e8ff83ffff	call 0x60cae0	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614825	e969030000	jmp 0x614b93	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614A3F	e89c80ffff	call 0x60cae0	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+contact dispatch	0x614BDE	e8fd7effff	call 0x60cae0	contact_normalization.asm	active controller	0 or 2 calls, virtual multiplicity open
+translation	0x46A7F3	d95c2410	fstp dword ptr [esp + 0x10]	effective_mass.asm	body impulse	mass required at each call
+translation	0x46A82A	d99e24010000	fstp dword ptr [esi + 0x124]	effective_mass.asm	body impulse	mass required at each call
+translation	0x46A83A	d99e28010000	fstp dword ptr [esi + 0x128]	effective_mass.asm	body impulse	mass required at each call
+translation	0x46A84A	d99e2c010000	fstp dword ptr [esi + 0x12c]	effective_mass.asm	body impulse	mass required at each call
+torque	0x60D69A	e8b1d2e5ff	call 0x46a950	effective_mass.asm	contact angular path	second always after nonzero request
+torque	0x60D76E	e8ddd1e5ff	call 0x46a950	effective_mass.asm	contact angular path	second always after nonzero request
+torque	0x46AA10	d95c2458	fstp dword ptr [esp + 0x58]	effective_mass.asm	contact angular path	second always after nonzero request
+torque	0x46AA3E	d99e30010000	fstp dword ptr [esi + 0x130]	effective_mass.asm	contact angular path	second always after nonzero request
+torque	0x46AA4E	d99e34010000	fstp dword ptr [esi + 0x134]	effective_mass.asm	contact angular path	second always after nonzero request
+torque	0x46AA5E	d99e38010000	fstp dword ptr [esi + 0x138]	effective_mass.asm	contact angular path	second always after nonzero request
+extra torque	0x61441B	e8f08fe4ff	call 0x45d410	angular_velocity_update.asm	pre-wheel controller path	exclude separately from BL
+extra torque	0x45D442	e809d50000	call 0x46a950	angular_velocity_update.asm	pre-wheel controller path	exclude separately from BL
+yaw and orientation	0x614BE5	d99630010000	fst dword ptr [esi + 0x130]	contact_normalization.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614BF1	d99634010000	fst dword ptr [esi + 0x134]	contact_normalization.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614C24	d99e38010000	fstp dword ptr [esi + 0x138]	contact_normalization.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614D52	d99e38010000	fstp dword ptr [esi + 0x138]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614DF3	d99e38010000	fstp dword ptr [esi + 0x138]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614E64	d99e38010000	fstp dword ptr [esi + 0x138]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614E6C	e84f4fe5ff	call 0x469dc0	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x469DD1	d99638010000	fst dword ptr [esi + 0x138]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x469DD7	d99634010000	fst dword ptr [esi + 0x134]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x469DDD	d99e30010000	fstp dword ptr [esi + 0x130]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x46A050	d95e10	fstp dword ptr [esi + 0x10]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614E78	e803ecdfff	call 0x413a80	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614E8A	e831e6e5ff	call 0x4734c0	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x4734C4	d99900170000	fstp dword ptr [ecx + 0x1700]	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614EC0	c7868814000000000000	mov dword ptr [esi + 0x1488], 0	angular_velocity_update.asm	P and matrix	link and freeze conditions
+yaw and orientation	0x614F95	c7868814000001000000	mov dword ptr [esi + 0x1488], 1	angular_velocity_update.asm	P and matrix	link and freeze conditions
+material and angular scale	0x614EF6	d99e30010000	fstp dword ptr [esi + 0x130]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614F04	d99e34010000	fstp dword ptr [esi + 0x134]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614F10	d99e38010000	fstp dword ptr [esi + 0x138]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614F16	8a86be010000	mov al, byte ptr [esi + 0x1be]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614F73	e808552700	call 0x88a480	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614FCD	d91b	fstp dword ptr [ebx]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614FD4	d95b04	fstp dword ptr [ebx + 4]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+material and angular scale	0x614FDA	d95b08	fstp dword ptr [ebx + 8]	angular_velocity_update.asm	P+1be selector	tarmac byte 1 bypasses linear scaling
+pre-damping	0x49BE17	e80456feff	call 0x481420	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x4818FA	e8f174feff	call 0x468df0	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x481905	e86682feff	call 0x469b70	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469BB4	0f84dc010000	je 0x469d96	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469DAC	e95ffcffff	jmp 0x469a10	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469A54	d99e24010000	fstp dword ptr [esi + 0x124]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469A62	d99e28010000	fstp dword ptr [esi + 0x128]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469A70	d99e2c010000	fstp dword ptr [esi + 0x12c]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469A7E	d99e30010000	fstp dword ptr [esi + 0x130]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B1A	d99e24010000	fstp dword ptr [esi + 0x124]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B28	d99e28010000	fstp dword ptr [esi + 0x128]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B34	d99e2c010000	fstp dword ptr [esi + 0x12c]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B4A	d99e30010000	fstp dword ptr [esi + 0x130]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B58	d99e34010000	fstp dword ptr [esi + 0x134]	velocity_damping.asm	body update	status and alpha branches
+pre-damping	0x469B64	d99e38010000	fstp dword ptr [esi + 0x138]	velocity_damping.asm	body update	status and alpha branches
+sleep	0x469D4C	ffd0	call eax	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D6D	890b	mov dword ptr [ebx], ecx	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D7B	895304	mov dword ptr [ebx + 4], edx	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D82	894308	mov dword ptr [ebx + 8], eax	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D89	8908	mov dword ptr [eax], ecx	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D8F	895004	mov dword ptr [eax + 4], edx	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+sleep	0x469D92	894808	mov dword ptr [eax + 8], ecx	velocity_damping.asm	virtual callback then zeros	nonexpansive stores, callback open
+position update	0x48231F	e85c17f9ff	call 0x413a80	velocity_damping.asm	body integration and replacements	path conditions needed
+position update	0x48232E	39ae8c140000	cmp dword ptr [esi + 0x148c], ebp	velocity_damping.asm	body integration and replacements	path conditions needed
+position update	0x482336	39aec8160000	cmp dword ptr [esi + 0x16c8], ebp	velocity_damping.asm	body integration and replacements	path conditions needed
+position update	0x482340	e8fbb7ffff	call 0x47db40	velocity_damping.asm	body integration and replacements	path conditions needed
+position update	0x482351	ffd0	call eax	velocity_damping.asm	body integration and replacements	path conditions needed
+position update	0x47D668	e8435dffff	call 0x4733b0	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D6B3	e8f8c1feff	call 0x4698b0	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D769	ffd2	call edx	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x4698CD	d99e24010000	fstp dword ptr [esi + 0x124]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D7EA	d9962c010000	fst dword ptr [esi + 0x12c]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D7F0	d99628010000	fst dword ptr [esi + 0x128]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D7F6	d99e24010000	fstp dword ptr [esi + 0x124]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D88E	d99e24010000	fstp dword ptr [esi + 0x124]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D89A	d99e28010000	fstp dword ptr [esi + 0x128]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D905	d9962c010000	fst dword ptr [esi + 0x12c]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D9DE	d99e24010000	fstp dword ptr [esi + 0x124]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47D9F2	d99e28010000	fstp dword ptr [esi + 0x128]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+position update	0x47DB10	d9962c010000	fst dword ptr [esi + 0x12c]	angular_velocity_update.asm	body integration and replacements	path conditions needed
+velocity source	0x4733FF	d99e08170000	fstp dword ptr [esi + 0x1708]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473415	d99e0c170000	fstp dword ptr [esi + 0x170c]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473431	d95c2408	fstp dword ptr [esp + 8]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473445	d99e08170000	fstp dword ptr [esi + 0x1708]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473453	d99e0c170000	fstp dword ptr [esi + 0x170c]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473467	d99e08170000	fstp dword ptr [esi + 0x1708]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473473	d99e0c170000	fstp dword ptr [esi + 0x170c]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x473494	d99608170000	fst dword ptr [esi + 0x1708]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x47349A	d9960c170000	fst dword ptr [esi + 0x170c]	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x47D9B9	e8b271f9ff	call 0x414b70	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x47D9C0	898e08170000	mov dword ptr [esi + 0x1708], ecx	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+velocity source	0x47D9C9	89960c170000	mov dword ptr [esi + 0x170c], edx	angular_velocity_update.asm	P+1708/170c	displacement/h, copied velocity, zero or target difference
+gravity and reset	0x473374	e96778ffff	jmp 0x46abe0	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x47339D	d9992c010000	fstp dword ptr [ecx + 0x12c]	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46AD9B	898624010000	mov dword ptr [esi + 0x124], eax	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46ADA7	898e28010000	mov dword ptr [esi + 0x128], ecx	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46ADB3	89962c010000	mov dword ptr [esi + 0x12c], edx	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46ADBE	898630010000	mov dword ptr [esi + 0x130], eax	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46ADCA	898e34010000	mov dword ptr [esi + 0x134], ecx	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46ADD6	899638010000	mov dword ptr [esi + 0x138], edx	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46AE13	d99e2c010000	fstp dword ptr [esi + 0x12c]	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+gravity and reset	0x46AE9D	e8aefaffff	call 0x46a950	angular_velocity_update.asm	virtual body integration	other velocity writes require gates
+global c1a8f8	0x45B4B0	d91485f8a8c100	fst dword ptr [eax*4 + 0xc1a8f8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x45B8B4	d915a8a9c100	fst dword ptr [0xc1a9a8]	velocity_damping.asm	direct store in export	check runtime value
+global c1a9a4	0x45B8BB	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global a14a4c	0x45B8DF	c6054c4aa10001	mov byte ptr [0xa14a4c], 1	velocity_damping.asm	direct store in export	check runtime value
+global c1a9a4	0x45BADF	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a4	0x45BBB1	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a4	0x45BBFD	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a4	0x47DC1F	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a4	0x47DC5B	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a4	0x47E522	d91da4a9c100	fstp dword ptr [0xc1a9a4]	velocity_damping.asm	direct store in export	path-specific
+global c1a9a8	0x49AB67	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x49B3AA	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global ce7564	0x536051	d9156475ce00	fst dword ptr [0xce7564]	physical_parameter_writers.asm	direct store in export	check runtime value
+global ce7564	0x5365E1	d9156475ce00	fst dword ptr [0xce7564]	physical_parameter_writers.asm	direct store in export	check runtime value
+global ce7564	0x536684	d9156475ce00	fst dword ptr [0xce7564]	physical_parameter_writers.asm	direct store in export	check runtime value
+global ce7564	0x536713	d91d6475ce00	fstp dword ptr [0xce7564]	physical_parameter_writers.asm	direct store in export	check runtime value
+global ce7564	0x536770	d9156475ce00	fst dword ptr [0xce7564]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x5BA7E9	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x5BA849	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x65E2F4	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x65E498	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x6C3F93	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c1a9a8	0x6C3FC7	d91da8a9c100	fstp dword ptr [0xc1a9a8]	physical_parameter_writers.asm	direct store in export	check runtime value
+global c2b1a8	0x8DBF92	d91da8b1c200	fstp dword ptr [0xc2b1a8]	contact_normalization.asm	direct store in export	check runtime value
+global 1b65044	0x8E245C	d91d4450b601	fstp dword ptr [0x1b65044]	physical_parameter_writers.asm	direct store in export	check runtime value
+global 1b65048	0x8E247C	d91d4850b601	fstp dword ptr [0x1b65048]	physical_parameter_writers.asm	direct store in export	check runtime value
+offset candidate	0x4A6E74	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4A6E85	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4A6E91	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4AE67C	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4B7F5A	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4B7F63	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4B7F97	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4BE12B	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4C102A	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4C1033	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4C6151	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4CEE84	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4CEE8C	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4D22D1	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4D22D7	d9965c010000	FST float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4D22EB	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F1749	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F17B0	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F17C3	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F17E2	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F33C8	d99960010000	FSTP float ptr [ECX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F33FD	d99170010000	FST float ptr [ECX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F340F	d99970010000	FSTP float ptr [ECX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F3428	d99970010000	FSTP float ptr [ECX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4F37E2	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x4FCB23	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x504C9D	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x504CA3	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x504EF8	d9905c010000	FST float ptr [EAX + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x504EFE	d99060010000	FST float ptr [EAX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x50604B	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FB04	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FB64	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FB77	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FB97	d99e6c010000	FSTP float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FBAD	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FC2C	d99e74010000	FSTP float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x54FC56	d99e74010000	FSTP float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551713	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55178C	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55179D	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x5517D8	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x5517E7	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551ADD	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551C55	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551EAB	d9965c010000	FST float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551EB9	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551EBF	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551ED3	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x551ED9	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x552062	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x5521A4	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x552737	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x552910	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x552923	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x557BEC	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55BCA3	d9916c010000	FST float ptr [ECX + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55BCD3	d99960010000	FSTP float ptr [ECX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55BD52	d99960010000	FSTP float ptr [ECX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55CAF3	d99e74010000	FSTP float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55CC99	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x55CCCB	d99e6c010000	FSTP float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577CB3	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577CD5	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577CDD	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577D96	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577DB0	d9965c010000	FST float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577DB8	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577E31	d99e58010000	FSTP float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577E3D	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x577E45	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6986D4	d9905c010000	FST float ptr [EAX + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6986DB	d99860010000	FSTP float ptr [EAX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C0248	d99160010000	FST float ptr [ECX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C02A7	d9916c010000	FST float ptr [ECX + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C02AF	d99170010000	FST float ptr [ECX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C02B5	d99174010000	FST float ptr [ECX + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C975D	d99e5c010000	FSTP float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C977B	d99e74010000	FSTP float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C9785	d99e60010000	FSTP float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C978F	d99e6c010000	FSTP float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6C97A9	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6D8D47	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6D8D55	d99e70010000	FSTP float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6DA28A	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6DA296	d9965c010000	FST float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6DA2B2	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x6DA2EA	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703634	d99158010000	FST float ptr [ECX + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x70363A	d9915c010000	FST float ptr [ECX + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703640	d99160010000	FST float ptr [ECX + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703652	d9916c010000	FST float ptr [ECX + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703658	d99170010000	FST float ptr [ECX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x70365E	d99174010000	FST float ptr [ECX + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703692	d99658010000	FST float ptr [ESI + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x703698	d9965c010000	FST float ptr [ESI + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7036A3	d99660010000	FST float ptr [ESI + 0x160]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7036BC	d9966c010000	FST float ptr [ESI + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7036C6	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7036D4	d99e74010000	FSTP float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7099B8	d99674010000	FST float ptr [ESI + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x709A1E	d99670010000	FST float ptr [ESI + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x70B1D0	d9986c010000	FSTP float ptr [EAX + 0x16c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x70B1DE	d99870010000	FSTP float ptr [EAX + 0x170]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x716688	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71686B	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x716A22	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x716CED	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x716E70	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7172C4	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71743A	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7179DF	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x717B26	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7180AB	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7181C8	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718698	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718771	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718AA7	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718C7C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718DFA	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x718F7F	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x719202	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71935C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7197CE	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x719910	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x719E20	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x719F33	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71A3AA	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71A482	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71AAEC	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71AC33	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71ADC5	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71AF4E	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71B1EC	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71B347	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71B71C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71B860	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71BDC7	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71BEDF	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71C3A4	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71C475	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71CA7A	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71CD58	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71D149	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71D269	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71D771	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71D86F	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71DC50	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71E9C3	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71EABF	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71EE7E	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71F34B	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71F4A2	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71F5CC	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71F716	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71F9F0	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71FB82	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x71FFBE	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72013F	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7206AE	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x720800	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x720C38	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x720D60	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x721219	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7212FE	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x721A9C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x721C0C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x721D5B	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x721E8E	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72212F	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72227A	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x722623	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x722765	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x722C07	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x722D05	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x722F43	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7230B3	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7231F8	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7232ED	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x723A3C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x723BE0	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x723D24	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x723E74	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x724157	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7242DA	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72466C	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7247E1	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x724CB7	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x724DFD	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7252B9	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7253DB	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7257E8	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7258C3	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x726143	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72629F	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7266A9	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7267AC	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x726B8E	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x726C9F	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x72715C	d9918c140000	FST float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x727249	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x727764	d9998c140000	FSTP float ptr [ECX + 0x148c]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x7314A3	d99074010000	FST float ptr [EAX + 0x174]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x737DAE	d99058010000	FST float ptr [EAX + 0x158]	export only	same offset, unresolved receiver	not attributed to player
+offset candidate	0x737DB4	d9985c010000	FSTP float ptr [EAX + 0x15c]	export only	same offset, unresolved receiver	not attributed to player
